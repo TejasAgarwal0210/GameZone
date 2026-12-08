@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GameZone</title><link rel="stylesheet" href="/static/css/style.css"><link rel="stylesheet" href="/static/css/ribbon.css"></head>
+<body>
+<header class="ribbon">
+  <h1 class="logo" data-p="games">🎮 GameZone</h1>
+  <nav><a data-p="games">Games</a><a data-p="score">Scoreboard</a><a data-p="faq">FAQs</a></nav>
+  <a data-p="profile" id="prof">👤 Profile</a>
+</header>
+<main>
+  <section id="games" class="page"></section>
+  <section id="play" class="page" hidden>
+    <div class="bar"><h2 id="ptitle"></h2><div><button id="restart">↻ Restart</button><button id="exit">Exit</button></div></div>
+    <p id="status"></p><div id="board"></div><p id="end" class="end"></p>
+  </section>
+  <section id="profile" class="page" hidden></section>
+  <section id="score" class="page" hidden></section>
+  <section id="faq" class="page" hidden>
+    <h2>FAQs</h2>
+    <h3>How do the games work?</h3>
+    <p><b>Snake Water Gun:</b> snake drinks water, water damages gun, gun kills snake. Best of 5.<br>
+    <b>Tic-Tac-Toe:</b> get three X in a row.<br><b>Number Guess:</b> fewer tries, more points.<br>
+    <b>Memory Match:</b> flip cards to find pairs.<br><b>Word Scramble:</b> unscramble 5 words.</p>
+    <h3>Do I need an account?</h3><p>You can play without one, but scores are saved only when you are logged in.</p>
+    <h3>What does the scoreboard show?</h3><p>Your total play time and the most recent scores of all players.</p>
+  </section>
+</main>
+<script src="/static/js/app.js"></script>
+</body></html>

@@ -1,0 +1,10 @@
+/* Top ribbon */
+.ribbon{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:1.5rem;padding:.7rem 1.5rem;
+  background:rgba(10,12,24,.85);backdrop-filter:blur(10px);border-bottom:2px solid transparent;
+  border-image:linear-gradient(90deg,#7b2ff7,#00d4ff,#ff2e93) 1;box-shadow:0 4px 24px rgba(0,212,255,.15)}
+.ribbon .logo{margin:0 auto 0 0;font-size:1.6rem;background:linear-gradient(90deg,#ffb703,#ff2e93);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.ribbon nav{display:flex;gap:.4rem}
+.ribbon a{margin:0;padding:.5rem 1rem;border-radius:999px;color:#c9d3ff;font-weight:600;transition:.2s}
+.ribbon a:hover{color:#fff;background:linear-gradient(90deg,#7b2ff7,#00d4ff);box-shadow:0 0 14px rgba(0,212,255,.6);transform:translateY(-2px)}
+#prof{border:1px solid #00d4ff}
